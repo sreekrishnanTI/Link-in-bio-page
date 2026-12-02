@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening YouTube… — Sreekrishnan Speaks</title>
+<meta property="og:title" content="How Money Really Works (India) — Sreekrishnan Speaks">
+<meta property="og:description" content="Watch the full series on YouTube. English + Malayalam audio.">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FBF5DA;color:#1d1d1b;
+       font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:24px}
+  h1{color:#0E6463;font-size:24px;margin:0 0 8px}
+  p{margin:0 0 22px;opacity:.75}
+  a.btn{display:inline-block;background:#0E6463;color:#fff;text-decoration:none;font-weight:700;
+        padding:16px 28px;border-radius:14px;box-shadow:4px 5px 0 #1d1d1b;font-size:18px}
+  small{display:block;margin-top:18px;opacity:.6}
+</style>
+</head>
+<body>
+<main>
+  <h1>Opening YouTube…</h1>
+  <p>How Money Really Works (India)</p>
+  <a class="btn" id="go" href="#">Watch on YouTube</a>
+  <small>If the app doesn't open, tap the button.</small>
+</main>
+<script>
+/* ===== EDIT ONLY THIS LINE: the playlist (or video) link ===== */
+var TARGET = "https://www.youtube.com/playlist?list=PLNQsgcZPnhrc";
+/* ============================================================= */
+(function(){
+  var ua = navigator.userAgent || "";
+  var isAndroid = /Android/i.test(ua), isIOS = /iPhone|iPad|iPod/i.test(ua);
+  var u = new URL(TARGET);
+  var path = u.host + u.pathname + u.search;
+  var appLink = TARGET;
+  if (isAndroid) {
+    appLink = "intent://" + path + "#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=" + encodeURIComponent(TARGET) + ";end";
+  } else if (isIOS) {
+    appLink = "youtube://" + path;
+  }
+  var btn = document.getElementById("go");
+  btn.href = appLink;
+  function open(){
+    window.location.href = appLink;
+    if (isIOS) setTimeout(function(){ if (!document.hidden) window.location.href = TARGET; }, 1500);
+  }
+  btn.addEventListener("click", function(e){ e.preventDefault(); open(); });
+  open();   // try automatically; in-app browsers may need the button tap
+})();
+</script>
+</body>
+</html>
