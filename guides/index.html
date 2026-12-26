@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free guides | Sreekrishnan Speaks</title>
+<meta name="description" content="Every free guide and link from the Sreekrishnan Speaks videos. Search by guide number, tool or topic.">
+<meta property="og:title" content="Free guides from Sreekrishnan Speaks">
+<meta property="og:description" content="Search by guide number, tool or topic.">
+<meta property="og:image" content="https://sreekrishnan.is-a.dev/icon-512.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#FBF5DA;--teal:#0E6463;--yellow:#F5D547;--ink:#1d1d1b}
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  body{background:var(--cream);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;
+    background-image:radial-gradient(rgba(14,100,99,.06) 1px,transparent 1px);background-size:18px 18px;padding:24px 20px 40px}
+  main{max-width:680px;margin:0 auto}
+  a{color:var(--teal)}
+  .brand{display:inline-flex;align-items:center;gap:12px;font:500 16px Oswald,sans-serif;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
+  .brand img{width:48px;height:48px;border-radius:50%}
+  h1{font:700 46px/1.08 Oswald,sans-serif;color:var(--teal);text-transform:uppercase;margin:22px 0 10px}
+  .lead{font-size:17px;margin-bottom:20px;max-width:34em}
+  label{display:block;font-weight:600;margin-bottom:6px}
+  input{width:100%;font:inherit;font-size:18px;color:var(--ink);background:#fff;border:2px solid var(--teal);border-radius:12px;padding:13px 16px}
+  input::placeholder{color:#5d6b66}
+  :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+  input:focus-visible{outline-color:var(--teal);outline-offset:1px}
+  .cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+  .cats button{font:600 15px Inter,sans-serif;color:var(--teal);background:#fff;border:2px solid var(--teal);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+  .cats button[aria-pressed=true]{background:var(--teal);color:#fff}
+  .count{font-size:15px;margin:14px 0 10px}
+  .list{list-style:none}
+  .list li{border-top:2px solid rgba(14,100,99,.3)}
+  .list li:last-child{border-bottom:2px solid rgba(14,100,99,.3)}
+  .item{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:start;padding:18px 6px;text-decoration:none;color:var(--ink)}
+  .item:hover{background:#fff}
+  .num{font:700 40px/1 Oswald,sans-serif;color:var(--teal);font-variant-numeric:tabular-nums;padding-top:2px}
+  .num span{background:linear-gradient(transparent 58%,var(--yellow) 58%);padding:0 3px}
+  .num.word{font-size:20px;line-height:1.25;font-weight:500}
+  .item b{display:block;font:500 23px/1.2 Oswald,sans-serif;color:var(--teal);margin-bottom:4px}
+  .item small{display:block;font-size:15px;margin-top:6px;font-weight:600}
+  .none{padding:24px 0}
+  .none button{font:600 16px Inter,sans-serif;color:var(--teal);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0}
+  footer{margin-top:34px;font-size:15px}
+  footer a{display:inline-block;padding:8px 18px 8px 0}
+  @media(max-width:420px){h1{font-size:40px}.item{grid-template-columns:60px 1fr;gap:12px}.num{font-size:34px}.num.word{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/"><img src="/icon-192.png" width="48" height="48" alt="">Sreekrishnan Speaks</a>
+  <h1>Free guides</h1>
+  <p class="lead">Every link and guide from my videos. Look for the guide number in the video title or pinned comment, and type it here.</p>
+
+  <label for="q">Search by number or topic</label>
+  <input id="q" type="search" placeholder="1, PDF, LocalDoc" autocomplete="off" enterkeyhint="search">
+  <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+  <p class="count" id="count" role="status"></p>
+
+  <!-- TO ADD A GUIDE: copy one <li>, paste it at the TOP, and change:
+       data-num (guide number), data-cat (category), data-words (extra search words), link, title and text.
+       The category buttons and the search update by themselves. -->
+  <ul class="list" id="list">
+    <li data-num="1" data-cat="PDF and files" data-words="localdoc aadhaar compress shrink merge redact hide number compare agreement offline wifi pdf editor പിഡിഎഫ്">
+      <a class="item" href="/localdoc/">
+        <span class="num"><span>#1</span></span>
+        <span><b>PDF work with the Wi-Fi off</b>Shrink, merge, hide numbers and compare PDFs on your own computer with LocalDoc.<small>PDF and files</small></span>
+      </a>
+    </li>
+    <li data-cat="Money" data-words="how money really works india series playlist youtube emi salary inflation credit card പണം">
+      <a class="item" href="/yt/">
+        <span class="num word">Video series</span>
+        <span><b>How Money Really Works (India)</b>The full series on YouTube, with English and Malayalam audio.<small>Money</small></span>
+      </a>
+    </li>
+  </ul>
+  <div class="none" id="none" hidden>
+    <p>No guide matches that. Try the number only, or one word like PDF.</p>
+    <button type="button" id="reset">Show all guides</button>
+  </div>
+
+  <footer><a href="https://www.youtube.com/@Sreekrishnan.T.I">YouTube</a><a href="https://www.instagram.com/sreekrishnan.in/">Instagram</a><a href="/">About me</a></footer>
+</main>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, q=$("q"), cats=$("cats"), items=[].slice.call($("list").children), cat="All";
+  var names=["All"]; items.forEach(function(li){ if(names.indexOf(li.dataset.cat)<0) names.push(li.dataset.cat); });
+  names.forEach(function(n){
+    var b=document.createElement("button"); b.type="button"; b.textContent=n;
+    b.onclick=function(){ cat=n; show(); }; cats.appendChild(b);
+  });
+  function show(){
+    var t=q.value.trim().toLowerCase(), m=t.match(/^(?:guide|no\.?|number)?\s*#?\s*0*(\d+)$/), n=0;
+    var words=t.split(/\s+/).filter(Boolean);
+    items.forEach(function(li){
+      var text=(li.textContent+" "+li.dataset.words).toLowerCase();
+      var hit=m ? li.dataset.num===m[1] : words.every(function(w){return text.indexOf(w)>=0});
+      // an exact guide number is found whatever category is chosen
+      var ok=hit && (m || cat==="All" || li.dataset.cat===cat);
+      li.hidden=!ok; if(ok) n++;
+    });
+    [].forEach.call(cats.children,function(b){ b.setAttribute("aria-pressed", String(b.textContent===(m?"All":cat))); });
+    $("count").textContent=n+(n===1?" result":" results"); $("count").hidden=!n; $("none").hidden=n>0;
+    try{ history.replaceState(null,"",t?"?q="+encodeURIComponent(q.value.trim()):location.pathname); }catch(e){}
+  }
+  q.value=new URLSearchParams(location.search).get("q")||"";
+  q.addEventListener("input",show);
+  $("reset").onclick=function(){ q.value=""; cat="All"; show(); q.focus(); };
+  show();
+})();
+</script>
+</body>
+</html>
