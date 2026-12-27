@@ -13,18 +13,18 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{--cream:#FBF5DA;--teal:#0E6463;--yellow:#F5D547;--ink:#1d1d1b}
   *{box-sizing:border-box;margin:0;padding:0}
   [hidden]{display:none!important}
-  body{background:var(--cream);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;
+  body{background:var(--cream);color:var(--ink);font:16px/1.5 Inter,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",system-ui,sans-serif;
     background-image:radial-gradient(rgba(14,100,99,.06) 1px,transparent 1px);background-size:18px 18px;padding:24px 20px 40px}
   main{max-width:680px;margin:0 auto}
   a{color:var(--teal)}
-  .brand{display:inline-flex;align-items:center;gap:12px;font:500 16px Oswald,sans-serif;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
+  .brand{display:inline-flex;align-items:center;gap:12px;font:500 16px Oswald,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;letter-spacing:.8px;text-transform:uppercase;text-decoration:none}
   .brand img{width:48px;height:48px;border-radius:50%}
-  h1{font:700 46px/1.08 Oswald,sans-serif;color:var(--teal);text-transform:uppercase;margin:22px 0 10px}
+  h1{font:700 46px/1.08 Oswald,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--teal);text-transform:uppercase;margin:22px 0 10px}
   .lead{font-size:17px;margin-bottom:20px;max-width:34em}
   label{display:block;font-weight:600;margin-bottom:6px}
   input{width:100%;font:inherit;font-size:18px;color:var(--ink);background:#fff;border:2px solid var(--teal);border-radius:12px;padding:13px 16px}
@@ -32,7 +32,7 @@
   :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
   input:focus-visible{outline-color:var(--teal);outline-offset:1px}
   .cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
-  .cats button{font:600 15px Inter,sans-serif;color:var(--teal);background:#fff;border:2px solid var(--teal);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+  .cats button{font:600 15px Inter,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--teal);background:#fff;border:2px solid var(--teal);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
   .cats button[aria-pressed=true]{background:var(--teal);color:#fff}
   .count{font-size:15px;margin:14px 0 10px}
   .list{list-style:none}
@@ -40,67 +40,65 @@
   .list li:last-child{border-bottom:2px solid rgba(14,100,99,.3)}
   .item{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:start;padding:18px 6px;text-decoration:none;color:var(--ink)}
   .item:hover{background:#fff}
-  .num{font:700 40px/1 Oswald,sans-serif;color:var(--teal);font-variant-numeric:tabular-nums;padding-top:2px}
+  .num{font:700 40px/1 Oswald,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--teal);font-variant-numeric:tabular-nums;padding-top:2px}
   .num span{background:linear-gradient(transparent 58%,var(--yellow) 58%);padding:0 3px}
   .num.word{font-size:20px;line-height:1.25;font-weight:500}
-  .item b{display:block;font:500 23px/1.2 Oswald,sans-serif;color:var(--teal);margin-bottom:4px}
+  .item b{display:block;font:500 23px/1.2 Oswald,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--teal);margin-bottom:4px}
   .item small{display:block;font-size:15px;margin-top:6px;font-weight:600}
   .none{padding:24px 0}
-  .none button{font:600 16px Inter,sans-serif;color:var(--teal);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0}
+  .none button{font:600 16px Inter,"Noto Sans Malayalam","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--teal);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0}
   footer{margin-top:34px;font-size:15px}
   footer a{display:inline-block;padding:8px 18px 8px 0}
   @media(max-width:420px){h1{font-size:40px}.item{grid-template-columns:60px 1fr;gap:12px}.num{font-size:34px}.num.word{font-size:17px}}
 </style>
+<link rel="stylesheet" href="/guides/lang.css">
+<script src="/guides/lang.js"></script>
 </head>
 <body>
 <main>
   <a class="brand" href="/"><img src="/icon-192.png" width="48" height="48" alt="">Sreekrishnan Speaks</a>
-  <h1>Free guides</h1>
-  <p class="lead">Every link and guide from my videos. Look for the guide number in the video title or pinned comment, and type it here.</p>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="ml" lang="ml">മലയാളം</button><button type="button" data-l="hi" lang="hi">हिन्दी</button><button type="button" data-l="ta" lang="ta">தமிழ்</button></div>
+  <h1><span class="t" lang="en">Free guides</span><span class="t" lang="ml">Free guides</span><span class="t" lang="hi">Free guides</span><span class="t" lang="ta">இலவச guides</span></h1>
+  <p class="lead"><span class="t" lang="en">Every link and guide from my videos. Look for the guide number in the video title or pinned comment, and type it here.</span><span class="t" lang="ml">എന്റെ videos-ലെ എല്ലാ links-ഉം guides-ഉം ഇവിടെയുണ്ട്. Video-യുടെ title-ലോ pinned comment-ലോ ഉള്ള guide number ഇവിടെ type ചെയ്യൂ.</span><span class="t" lang="hi">मेरे videos के सारे links और guides यहाँ हैं। Video के title या pinned comment में दिया guide number यहाँ लिखिए।</span><span class="t" lang="ta">என் videos-ன் எல்லா links, guides இங்கே உள்ளன. Video title அல்லது pinned comment-ல் உள்ள guide எண்ணை இங்கே type செய்யுங்கள்.</span></p>
 
-  <label for="q">Search by number or topic</label>
-  <input id="q" type="search" placeholder="1, PDF, LocalDoc" autocomplete="off" enterkeyhint="search">
-  <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+  <label for="q"><span class="t" lang="en">Search by number or topic</span><span class="t" lang="ml">Number അല്ലെങ്കിൽ വിഷയം തിരയൂ</span><span class="t" lang="hi">Number या विषय से खोजिए</span><span class="t" lang="ta">எண் அல்லது தலைப்பைத் தேடுங்கள்</span></label>
+  <input id="q" type="search" placeholder="1, PDF, 1930" autocomplete="off" enterkeyhint="search">
+  <div class="cats" id="cats" role="group" aria-label="Categories"><button type="button" data-cat="All"><span class="t" lang="en">All</span><span class="t" lang="ml">എല്ലാം</span><span class="t" lang="hi">सभी</span><span class="t" lang="ta">எல்லாம்</span></button><button type="button" data-cat="Online safety"><span class="t" lang="en">Online safety</span><span class="t" lang="ml">Online സുരക്ഷ</span><span class="t" lang="hi">Online सुरक्षा</span><span class="t" lang="ta">Online பாதுகாப்பு</span></button><button type="button" data-cat="PDF and files"><span class="t" lang="en">PDF and files</span><span class="t" lang="ml">PDF, files</span><span class="t" lang="hi">PDF और files</span><span class="t" lang="ta">PDF, files</span></button><button type="button" data-cat="Money"><span class="t" lang="en">Money</span><span class="t" lang="ml">പണം</span><span class="t" lang="hi">पैसा</span><span class="t" lang="ta">பணம்</span></button></div>
   <p class="count" id="count" role="status"></p>
 
-  <!-- TO ADD A GUIDE: copy one <li>, paste it at the TOP, and change:
-       data-num (guide number), data-cat (category), data-words (extra search words), link, title and text.
-       The category buttons and the search update by themselves. -->
+  <!-- TO ADD A GUIDE: copy one <li> to the TOP of the list, then change data-num, data-cat, data-words, the link
+       and the text in all four languages (en, ml, hi, ta). A new category also needs its own button above. -->
   <ul class="list" id="list">
-    <li data-num="2" data-cat="Online safety" data-words="1930 rbi upi otp bank fraud cyber crime complaint compensation 25000 85% refund money back digital arrest തട്ടിപ്പ് പൈസ പോയി">
+    <li data-num="2" data-cat="Online safety" data-words="1930 rbi upi otp bank fraud scam cyber crime complaint compensation 25000 85% refund money back digital arrest തട്ടിപ്പ് പൈസ പോയി ठगी धोखाधड़ी மோசடி">
       <a class="item" href="/fraud/">
         <span class="num"><span>#2</span></span>
-        <span><b>Lost money to an online scam?</b>What to do in the first hour, what to tell 1930, and how much can come back. Malayalam and English.<small>Online safety</small></span>
+        <span><b><span class="t" lang="en">Lost money to an online scam?</span><span class="t" lang="ml">Online തട്ടിപ്പിൽ പൈസ പോയോ?</span><span class="t" lang="hi">Online ठगी में पैसे चले गए?</span><span class="t" lang="ta">Online மோசடியில் பணம் போச்சா?</span></b><span class="t" lang="en">What to do in the first hour, what to tell 1930, and how much can come back.</span><span class="t" lang="ml">ആദ്യത്തെ മണിക്കൂറിൽ ചെയ്യേണ്ടത്, 1930-ൽ പറയേണ്ടത്, എത്ര തിരികെ കിട്ടാം.</span><span class="t" lang="hi">पहले घंटे में क्या करें, 1930 पर क्या बताएँ, और कितना वापस मिल सकता है।</span><span class="t" lang="ta">முதல் ஒரு மணி நேரத்தில் செய்ய வேண்டியது, 1930-ல் சொல்ல வேண்டியது, எவ்வளவு திரும்பக் கிடைக்கலாம்.</span><small><span class="t" lang="en">Online safety</span><span class="t" lang="ml">Online സുരക്ഷ</span><span class="t" lang="hi">Online सुरक्षा</span><span class="t" lang="ta">Online பாதுகாப்பு</span></small></span>
       </a>
     </li>
-    <li data-num="1" data-cat="PDF and files" data-words="localdoc aadhaar compress shrink merge redact hide number compare agreement offline wifi pdf editor പിഡിഎഫ്">
+    <li data-num="1" data-cat="PDF and files" data-words="localdoc aadhaar compress shrink merge redact hide number compare agreement offline wifi pdf editor പിഡിഎഫ് पीडीएफ பிடிஎஃப்">
       <a class="item" href="/localdoc/">
         <span class="num"><span>#1</span></span>
-        <span><b>PDF work with the Wi-Fi off</b>Shrink, merge, hide numbers and compare PDFs on your own computer with LocalDoc.<small>PDF and files</small></span>
+        <span><b><span class="t" lang="en">PDF work with the Wi-Fi off</span><span class="t" lang="ml">Wi-Fi off ചെയ്ത് PDF work</span><span class="t" lang="hi">Wi-Fi बंद करके PDF का काम</span><span class="t" lang="ta">Wi-Fi இல்லாமல் PDF வேலை</span></b><span class="t" lang="en">Shrink, merge, hide numbers and compare PDFs on your own computer with LocalDoc.</span><span class="t" lang="ml">PDF ചെറുതാക്കാം, ഒന്നാക്കാം, number മറയ്ക്കാം, compare ചെയ്യാം, സ്വന്തം computer-ൽ, LocalDoc ഉപയോഗിച്ച്.</span><span class="t" lang="hi">अपने computer पर LocalDoc से PDF छोटा कीजिए, जोड़िए, नंबर छिपाइए और फ़र्क देखिए।</span><span class="t" lang="ta">உங்கள் computer-ல் LocalDoc மூலம் PDF-ஐச் சிறிதாக்கலாம், இணைக்கலாம், எண்ணை மறைக்கலாம், ஒப்பிடலாம்.</span><small><span class="t" lang="en">PDF and files</span><span class="t" lang="ml">PDF, files</span><span class="t" lang="hi">PDF और files</span><span class="t" lang="ta">PDF, files</span></small></span>
       </a>
     </li>
     <li data-cat="Money" data-words="how money really works india series playlist youtube emi salary inflation credit card പണം">
       <a class="item" href="/yt/">
-        <span class="num word">Video series</span>
-        <span><b>How Money Really Works (India)</b>The full series on YouTube, with English and Malayalam audio.<small>Money</small></span>
+        <span class="num word"><span class="t" lang="en">Video series</span><span class="t" lang="ml">Video series</span><span class="t" lang="hi">Video series</span><span class="t" lang="ta">Video series</span></span>
+        <span><b><span class="t" lang="en">How Money Really Works (India)</span><span class="t" lang="ml">How Money Really Works (India)</span><span class="t" lang="hi">How Money Really Works (India)</span><span class="t" lang="ta">How Money Really Works (India)</span></b><span class="t" lang="en">The full series on YouTube, with English and Malayalam audio.</span><span class="t" lang="ml">YouTube-ലെ മുഴുവൻ series, English, Malayalam audio-യിൽ.</span><span class="t" lang="hi">YouTube पर पूरी series, English और Malayalam audio में।</span><span class="t" lang="ta">YouTube-ல் முழு series, English, Malayalam audio-வில்.</span><small><span class="t" lang="en">Money</span><span class="t" lang="ml">പണം</span><span class="t" lang="hi">पैसा</span><span class="t" lang="ta">பணம்</span></small></span>
       </a>
     </li>
   </ul>
   <div class="none" id="none" hidden>
-    <p>No guide matches that. Try the number only, or one word like PDF.</p>
-    <button type="button" id="reset">Show all guides</button>
+    <p><span class="t" lang="en">No guide matches that. Try the number only, or one word like PDF.</span><span class="t" lang="ml">അങ്ങനെ ഒരു guide കണ്ടില്ല. Number മാത്രം, അല്ലെങ്കിൽ PDF പോലെ ഒരു വാക്ക് type ചെയ്യൂ.</span><span class="t" lang="hi">ऐसी कोई guide नहीं मिली। सिर्फ़ number, या PDF जैसा एक शब्द लिखकर देखिए।</span><span class="t" lang="ta">அப்படி ஒரு guide இல்லை. எண்ணை மட்டும், அல்லது PDF போன்ற ஒரு சொல்லை type செய்து பாருங்கள்.</span></p>
+    <button type="button" id="reset"><span class="t" lang="en">Show all guides</span><span class="t" lang="ml">എല്ലാ guides-ഉം കാണിക്കൂ</span><span class="t" lang="hi">सभी guides दिखाइए</span><span class="t" lang="ta">எல்லா guides-ஐயும் காட்டு</span></button>
   </div>
 
-  <footer><a href="https://www.youtube.com/@Sreekrishnan.T.I">YouTube</a><a href="https://www.instagram.com/sreekrishnan.in/">Instagram</a><a href="/">About me</a></footer>
+  <footer><a href="https://www.youtube.com/@Sreekrishnan.T.I">YouTube</a><a href="https://www.instagram.com/sreekrishnan.in/">Instagram</a><a href="/"><span class="t" lang="en">About me</span><span class="t" lang="ml">എന്നെക്കുറിച്ച്</span><span class="t" lang="hi">मेरे बारे में</span><span class="t" lang="ta">என்னைப் பற்றி</span></a></footer>
 </main>
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)}, q=$("q"), cats=$("cats"), items=[].slice.call($("list").children), cat="All";
-  var names=["All"]; items.forEach(function(li){ if(names.indexOf(li.dataset.cat)<0) names.push(li.dataset.cat); });
-  names.forEach(function(n){
-    var b=document.createElement("button"); b.type="button"; b.textContent=n;
-    b.onclick=function(){ cat=n; show(); }; cats.appendChild(b);
-  });
+  [].forEach.call(cats.children,function(b){ b.onclick=function(){ cat=b.dataset.cat; show(); }; });
   function show(){
     var t=q.value.trim().toLowerCase(), m=t.match(/^(?:guide|no\.?|number)?\s*#?\s*0*(\d+)$/), n=0;
     // 1930 is a phone number, not a guide number: only treat it as one if that guide exists
@@ -113,13 +111,14 @@
       var ok=hit && (m || cat==="All" || li.dataset.cat===cat);
       li.hidden=!ok; if(ok) n++;
     });
-    [].forEach.call(cats.children,function(b){ b.setAttribute("aria-pressed", String(b.textContent===(m?"All":cat))); });
-    $("count").textContent=n+(n===1?" result":" results"); $("count").hidden=!n; $("none").hidden=n>0;
-    try{ history.replaceState(null,"",t?"?q="+encodeURIComponent(q.value.trim()):location.pathname); }catch(e){}
+    [].forEach.call(cats.children,function(b){ b.setAttribute("aria-pressed", String(b.dataset.cat===(m?"All":cat))); });
+    var R={en:n===1?"result":"results",ml:"എണ്ണം",hi:"नतीजे",ta:"முடிவுகள்"}; $("count").textContent=n+" "+(R[document.documentElement.lang]||R.en); $("count").hidden=!n; $("none").hidden=n>0;
+    try{ var u=new URL(location.href); if(t) u.searchParams.set("q",q.value.trim()); else u.searchParams.delete("q"); history.replaceState(null,"",u); }catch(e){}
   }
   q.value=new URLSearchParams(location.search).get("q")||"";
   q.addEventListener("input",show);
   $("reset").onclick=function(){ q.value=""; cat="All"; show(); q.focus(); };
+  document.addEventListener("langchange",show);
   show();
 })();
 </script>
