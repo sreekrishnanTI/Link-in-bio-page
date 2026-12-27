@@ -67,6 +67,12 @@
        data-num (guide number), data-cat (category), data-words (extra search words), link, title and text.
        The category buttons and the search update by themselves. -->
   <ul class="list" id="list">
+    <li data-num="2" data-cat="Online safety" data-words="1930 rbi upi otp bank fraud cyber crime complaint compensation 25000 85% refund money back digital arrest തട്ടിപ്പ് പൈസ പോയി">
+      <a class="item" href="/fraud/">
+        <span class="num"><span>#2</span></span>
+        <span><b>Lost money to an online scam?</b>What to do in the first hour, what to tell 1930, and how much can come back. Malayalam and English.<small>Online safety</small></span>
+      </a>
+    </li>
     <li data-num="1" data-cat="PDF and files" data-words="localdoc aadhaar compress shrink merge redact hide number compare agreement offline wifi pdf editor പിഡിഎഫ്">
       <a class="item" href="/localdoc/">
         <span class="num"><span>#1</span></span>
@@ -97,6 +103,8 @@
   });
   function show(){
     var t=q.value.trim().toLowerCase(), m=t.match(/^(?:guide|no\.?|number)?\s*#?\s*0*(\d+)$/), n=0;
+    // 1930 is a phone number, not a guide number: only treat it as one if that guide exists
+    if(m && m[1].length>2 && !items.some(function(li){return li.dataset.num===m[1]})) m=null;
     var words=t.split(/\s+/).filter(Boolean);
     items.forEach(function(li){
       var text=(li.textContent+" "+li.dataset.words).toLowerCase();
